@@ -1,0 +1,282 @@
+{
+  "layout-and-spacing": {
+    "content-width": "100%",
+    "content-max-width": "1310px",
+    "content-horizontal-alignment": "center",
+    "box-sizing": "border-box",
+    "section-background-width": "100%",
+    "section-background-colors": "contrasting neighboring sections",
+    "section-heading-alignment": "consistent within section",
+    "column-gap": "40px"
+  },
+  "responsive-spacing": {
+    "page-horizontal-padding": {
+      "desktop": "30px",
+      "tablet": "25px",
+      "mobile": "20px"
+    },
+    "section-vertical-padding": {
+      "desktop": "50px",
+      "tablet": "40px",
+      "mobile": "30px"
+    },
+    "card-internal-padding": {
+      "desktop": "30px",
+      "tablet": "25px",
+      "mobile": "20px"
+    }
+  },
+  "element-spacing": {
+    "heading-to-paragraph-spacing": "20px",
+    "paragraph-to-paragraph-spacing": "16px",
+    "paragraph-to-button-spacing": "25px",
+    "icon-to-heading-spacing": "15px",
+    "section-intro-to-content-spacing": "30px",
+    "list-item-spacing": "8px"
+  },
+  "typography": {
+    "body-font-size": "18px",
+    "body-line-height": 1.6,
+    "body-text-alignment": "left",
+    "default-dark-text-color": "#222222",
+    "default-light-text-color": "#FFFFFF",
+    "maximum-font-families": 3,
+    "paragraph-max-width": "75ch where practical"
+  },
+  "default-heading-sizes": {
+    "h1-font-size": {
+      "desktop": "60px",
+      "tablet": "48px",
+      "mobile": "36px"
+    },
+    "h2-font-size": {
+      "desktop": "42px",
+      "tablet": "36px",
+      "mobile": "30px"
+    },
+    "h3-font-size": {
+      "desktop": "32px",
+      "tablet": "28px",
+      "mobile": "26px"
+    },
+    "h4-font-size": {
+      "desktop": "26px",
+      "tablet": "24px",
+      "mobile": "22px"
+    },
+    "h5-font-size": {
+      "desktop": "22px",
+      "tablet": "22px",
+      "mobile": "20px"
+    },
+    "h6-font-size": {
+      "desktop": "20px",
+      "tablet": "20px",
+      "mobile": "18px"
+    },
+    "h1-line-height": 1.1,
+    "h2-h3-line-height": 1.2,
+    "h4-h6-line-height": 1.3
+  },
+  "editorial-standards": {
+    "title-case-style": "AP style",
+    "title-case-applies-to": [
+      "headings",
+      "page titles",
+      "navigation",
+      "buttons",
+      "CTAs"
+    ],
+    "body-capitalization": "sentence case",
+    "oxford-comma": true,
+    "em-dashes": false,
+    "language": "American English"
+  },
+  "header-and-navigation": {
+    "logo-link": "homepage",
+    "navigation-alignment": "right",
+    "mobile-navigation": "hamburger menu",
+    "dropdown-navigation": "desktop and mobile compatible",
+    "active-navigation-state": "required",
+    "header-cta": "required"
+  },
+  "hero-sections": {
+    "primary-heading": "H1",
+    "primary-cta": "required",
+    "background-image-sizing": "cover",
+    "background-image-position": "center"
+  },
+  "interior-page-headers": {
+    "page-header": "required on all interior pages",
+    "page-header-heading": "H1",
+    "page-header-title": "matches navigation label or page name",
+    "page-header-image": "preferred where appropriate",
+    "page-header-layout": "consistent throughout interior pages",
+    "page-header-text-contrast": "accessible"
+  },
+  "cards": {
+    "card-border-radius": "20px",
+    "card-height": "equal height within grouped sections",
+    "card-gap": "20px",
+    "card-button-alignment": "consistent within grouped sections",
+    "card-image-aspect-ratio": "consistent within grouped sections"
+  },
+  "buttons-and-links": {
+    "button-font-size": "18px",
+    "button-text": "action-oriented",
+    "button-hover-state": "required",
+    "button-cursor": "pointer",
+    "button-minimum-height": "44px",
+    "button-group-gap": "15px",
+    "button-text-wrapping": "avoided",
+    "button-icon-alignment": "vertically centered",
+    "internal-links": "same tab",
+    "external-links": "new tab",
+    "phone-number-links": "tel",
+    "email-address-links": "mailto"
+  },
+  "images-and-media": {
+    "image-max-width": "100%",
+    "image-aspect-ratio": "maintained",
+    "image-stretching": "prohibited",
+    "image-alt-text": "required for informative images",
+    "decorative-image-alt-text": "empty",
+    "image-compression": "required",
+    "responsive-images": "required",
+    "preferred-image-format": "WebP",
+    "below-fold-image-loading": "lazy",
+    "hero-image-loading": "eager",
+    "video-autoplay-audio": "disabled"
+  },
+  "icons": {
+    "icon-style": "consistent",
+    "icon-size": "consistent within grouped elements",
+    "icon-alignment": "consistent",
+    "icon-only-buttons": "accessible labels required"
+  },
+  "forms": {
+    "form-heading": "required, descriptive of form purpose",
+    "field-labels": "visible",
+    "required-field-indicators": "required",
+    "field-validation": "required",
+    "error-messages": "required",
+    "submission-confirmation": "required",
+    "spam-protection": "required",
+    "field-spacing": "20px",
+    "mobile-field-width": "100%",
+    "form-input-minimum-height": "44px",
+    "form-input-font-size": "18px",
+    "form-placeholder-text": "not a substitute for labels",
+    "form-submit-button-text": "descriptive of action",
+    "form-notifications": "configured and tested",
+    "form-submission-storage": "configured"
+  },
+  "footer": {
+    "company-logo": "required",
+    "company-description": "brief business overview or tagline",
+    "footer-navigation-heading": "Site Map",
+    "footer-navigation-links": "mirror main navigation, including relevant subpages",
+    "contact-information": "required",
+    "office-hours": "required where applicable",
+    "service-areas": "included where applicable",
+    "footer-cta": "required",
+    "social-media-icons": "required when active profiles exist",
+    "social-media-icon-colors": "aligned with brand colors",
+    "social-media-icon-hover-state": "aligned with brand colors",
+    "social-media-icon-accessible-labels": "required",
+    "footer-column-alignment": "top",
+    "footer-column-headings": "consistent styling",
+    "footer-columns": "responsive",
+    "html-sitemap-link": "required",
+    "privacy-policy-link": "required",
+    "copyright-year": "dynamic",
+    "copyright-format": "© [Year] [Company Name]. All Rights Reserved."
+  },
+  "responsive-behavior": {
+    "horizontal-overflow": "prohibited",
+    "mobile-column-stacking": "required",
+    "mobile-content-order": "logical",
+    "minimum-touch-target": "44px by 44px",
+    "text-overlapping": "prohibited",
+    "content-clipping": "prohibited",
+    "table-mobile-overflow": "contained within table wrapper"
+  },
+  "animation-and-motion": {
+    "animation-style": "subtle and purposeful",
+    "autoplay-carousels": "disabled by default",
+    "reduced-motion-preference": "respected"
+  },
+  "accessibility": {
+    "accessibility-target": "WCAG 2.2 AA",
+    "standard-text-contrast-ratio": "minimum 4.5:1",
+    "large-text-contrast-ratio": "minimum 3:1",
+    "keyboard-navigation": "required",
+    "visible-focus-indicators": "required",
+    "skip-to-content-link": "required",
+    "color-only-indicators": "prohibited"
+  },
+  "seo-and-page-structure": {
+    "h1-per-page": 1,
+    "heading-hierarchy": "logical, sequential nesting",
+    "meta-title": "unique per indexable page",
+    "meta-description": "unique per indexable page",
+    "url-format": "lowercase, hyphen-separated",
+    "canonical-urls": "required",
+    "xml-sitemap": "required",
+    "html-sitemap-page": "required",
+    "robots-txt": "required",
+    "structured-data": "applicable schema types",
+    "internal-linking": "relevant and descriptive"
+  },
+  "functionality": {
+    "favicon": "required",
+    "custom-404-page": "required",
+    "broken-links": "prohibited",
+    "placeholder-content": "prohibited at launch",
+    "redirects": "301 for permanently changed URLs"
+  },
+  "performance": {
+    "browser-caching": "enabled",
+    "css-js-minification": "enabled where compatible",
+    "unused-code": "minimized",
+    "unnecessary-plugins": "prohibited",
+    "largest-contentful-paint-target": "2.5s or less",
+    "interaction-to-next-paint-target": "200ms or less",
+    "cumulative-layout-shift-target": "0.1 or less"
+  },
+  "development": {
+    "global-style-variables": "required",
+    "reusable-components": "required",
+    "semantic-html": "required",
+    "inline-styles": "minimized",
+    "duplicate-code": "minimized",
+    "class-naming": "consistent",
+    "hardcoded-client-information": "minimized"
+  },
+  "security": {
+    "ssl-certificate": "required",
+    "https-redirect": "required",
+    "mixed-content": "prohibited",
+    "software-updates": "current at launch",
+    "website-backup": "required before launch"
+  },
+  "quality-assurance": {
+    "responsive-testing": [
+      "desktop",
+      "tablet",
+      "mobile"
+    ],
+    "browser-testing": [
+      "Chrome",
+      "Safari",
+      "Firefox",
+      "Edge"
+    ],
+    "link-testing": "required",
+    "form-testing": "required",
+    "accessibility-testing": "required",
+    "spelling-and-grammar-review": "required",
+    "performance-testing": "required",
+    "console-errors": "resolved before launch"
+  }
+}

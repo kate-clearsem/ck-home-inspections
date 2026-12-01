@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44.63 54.54">
+  <defs>
+    <style>
+      .h {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 5px;
+      }
+    </style>
+  </defs>
+  <g id="b" data-name="Group 38">
+    <path id="c" data-name="Path 146" class="h" d="M7.45,52.04c-2.74,0-4.95-2.22-4.95-4.95V7.45c0-2.74,2.22-4.95,4.95-4.95h19.81c1.58,0,3.1.63,4.22,1.75l8.89,8.89c1.13,1.12,1.76,2.64,1.75,4.23v29.72c0,2.74-2.22,4.95-4.95,4.95H7.45Z"/>
+    <path id="d" data-name="Path 147" class="h" d="M27.27,2.5v12.38c0,1.37,1.11,2.48,2.48,2.48h12.38"/>
+    <path id="e" data-name="Path 148" class="h" d="M12.41,42.13v-4.95"/>
+    <path id="f" data-name="Path 149" class="h" d="M22.32,42.13v-9.91"/>
+    <path id="g" data-name="Path 150" class="h" d="M32.22,42.13v-14.86"/>
+  </g>
+</svg>

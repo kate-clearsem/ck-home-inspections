@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 22.02">
+  <defs>
+    <style>
+      .e {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <g id="b" data-name="Group 1105">
+    <path id="c" data-name="Path 639" class="e" d="M17,9c0,5-5.5,10.2-7.4,11.8-.4.3-.8.3-1.2,0-1.9-1.6-7.4-6.8-7.4-11.8S4.6,1,9,1s8,3.6,8,8"/>
+    <circle id="d" data-name="Ellipse 25" class="e" cx="9" cy="9" r="3"/>
+  </g>
+</svg>

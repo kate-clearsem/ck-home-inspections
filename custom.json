@@ -1,0 +1,292 @@
+{
+  "project": "CK Builders & Home Inspections",
+  "design-direction": "Professional, modern, clean, construction-inspired",
+  "standards": {
+    "inherit-universal-standards": true,
+    "custom-settings-override-universal": true,
+    "reuse-existing-components": true
+  },
+  "colors": {
+    "primary": "#102E53",
+    "secondary": "#2452AA",
+    "accent": "#64933E",
+    "light-background": "#F2F2F2",
+    "dark-background": "#102E53",
+    "border": "#DDDDDD"
+  },
+  "typography": {
+    "heading-font-family": "Martel Sans",
+    "heading-font-weight": 600,
+    "body-font-family": "Martel Sans",
+    "body-font-weight": 400,
+    "heading-color": "primary",
+    "desktop-heading-sizes": {
+      "h1": "75px",
+      "h2": "60px",
+      "h3": "40px",
+      "h4": "25px"
+    },
+    "responsive-heading-scaling": true
+  },
+  "section-headings": {
+    "eyebrow": {
+      "enabled": true,
+      "font-size": "14px",
+      "font-weight": 400,
+      "text-transform": "uppercase",
+      "letter-spacing": "2px"
+    },
+    "left-aligned": {
+      "accent-position": "left",
+      "accent-color": "accent",
+      "accent-width": "3px",
+      "text-offset": "20px"
+    },
+    "center-aligned": {
+      "accent-position": "below-description",
+      "accent-color": "accent",
+      "accent-width": "120px",
+      "accent-height": "3px"
+    }
+  },
+  "buttons": {
+    "border-radius": "7px",
+    "font-weight": 600,
+    "primary-background": "primary",
+    "primary-text": "#FFFFFF",
+    "primary-hover-background": "secondary",
+    "secondary-background": "accent",
+    "secondary-text": "#FFFFFF",
+    "secondary-hover-background": "#4E7730",
+    "light-background": "#FFFFFF",
+    "light-text": "primary"
+  },
+  "cards": {
+    "border-radius": "7px",
+    "background": "#FFFFFF",
+    "border": "1px solid #E5E5E5",
+    "box-shadow": "0 3px 10px rgba(0,0,0,0.10)"
+  },
+  "icons": {
+    "library": "Lucide",
+    "format": "SVG",
+    "style": "outline",
+    "stroke-width": 2.4,
+    "service-icon-size": "50px",
+    "feature-icon-size": "50px",
+    "trust-icon-size": "40px",
+    "checklist-icon-size": "20px",
+    "default-color": "secondary",
+    "checklist-color": "accent",
+    "dark-section-color": "#FFFFFF",
+    "color-inheritance": "currentColor"
+  },
+  "images": {
+    "border-radius": "0px",
+    "object-fit": "cover",
+    "preferred-source": "client-provided",
+    "format": "WebP"
+  },
+  "top-bar": {
+    "background": "primary",
+    "text-color": "#FFFFFF",
+    "left-content": "service-area",
+    "right-content": "phone-number",
+    "font-size": "14px"
+  },
+  "header": {
+    "homepage-style": "transparent-overlay",
+    "interior-page-style": "solid-primary",
+    "logo-version": "white",
+    "navigation-alignment": "right",
+    "navigation-color": "#FFFFFF",
+    "navigation-hover-color": "accent",
+    "cta-style": "secondary"
+  },
+  "hero": {
+    "layout": "two-column",
+    "background-type": "full-width-image",
+    "overlay-color": "primary",
+    "overlay-opacity": 0.8,
+    "text-color": "#FFFFFF",
+    "content-width": "55%",
+    "form-width": "45%",
+    "content-alignment": "center-left",
+    "cta-style": "light",
+    "mobile-layout": "stacked"
+  },
+  "forms": {
+    "container-background": "#FFFFFF",
+    "container-border-radius": "7px",
+    "container-padding": "25px",
+    "container-shadow": true,
+    "title-color": "primary",
+    "field-background": "#FFFFFF",
+    "field-border": "1px solid #DDDDDD",
+    "field-border-radius": "4px",
+    "field-gap": "10px",
+    "submit-button-style": "primary"
+  },
+  "trust-bar": {
+    "desktop-columns": 3,
+    "mobile-columns": 1,
+    "position": "overlap-hero-bottom",
+    "overlap": "60px",
+    "card-background": "secondary",
+    "card-text-color": "#FFFFFF",
+    "card-border": "4px solid #FFFFFF",
+    "card-border-radius": "7px",
+    "card-shadow": true,
+    "card-layout": "horizontal-icon-text"
+  },
+  "about": {
+    "background": "#FFFFFF",
+    "layout": "two-column",
+    "content-position": "left",
+    "image-position": "right",
+    "heading-style": "left-aligned",
+    "image-layout": "asymmetrical-four-image-collage"
+  },
+  "services": {
+    "background": "light-background",
+    "heading-style": "center-aligned",
+    "desktop-columns": 3,
+    "tablet-columns": 2,
+    "mobile-columns": 1,
+    "card-count": 6,
+    "card-content-alignment": "center",
+    "card-padding": "30px",
+    "card-heading-color": "primary",
+    "icon-position": "above-heading",
+    "section-cta-alignment": "center"
+  },
+  "inspection-areas": {
+    "background": "#FFFFFF",
+    "layout": "two-column",
+    "image-position": "left",
+    "content-position": "right",
+    "heading-style": "left-aligned",
+    "checklist-desktop-columns": 3,
+    "checklist-mobile-columns": 1,
+    "checklist-icon": "circle-check"
+  },
+  "demolition": {
+    "background": "#FFFFFF",
+    "layout": "two-column",
+    "content-position": "left",
+    "image-position": "right",
+    "heading-style": "left-aligned"
+  },
+  "why-choose-us": {
+    "background-type": "full-width-image",
+    "overlay-color": "primary",
+    "overlay-opacity": 0.9,
+    "text-color": "#FFFFFF",
+    "heading-style": "center-aligned",
+    "desktop-columns": 4,
+    "tablet-columns": 2,
+    "mobile-columns": 1,
+    "feature-background": "transparent",
+    "feature-content-alignment": "center"
+  },
+  "service-areas": {
+    "background": "#FFFFFF",
+    "layout": "two-column",
+    "content-position": "left",
+    "map-position": "right",
+    "heading-style": "left-aligned",
+    "location-list-columns": 2
+  },
+  "reviews": {
+    "background": "light-background",
+    "heading-style": "left-aligned",
+    "desktop-columns": 3,
+    "tablet-columns": 2,
+    "mobile-columns": 1,
+    "card-style": "default",
+    "show-reviewer-image": true,
+    "show-star-rating": true,
+    "show-platform-icon": true,
+    "section-cta-position": "heading-right"
+  },
+  "faq": {
+    "background": "#FFFFFF",
+    "layout": "two-column",
+    "content-position": "left",
+    "accordion-position": "right",
+    "heading-style": "left-aligned",
+    "accordion-background": "light-background",
+    "accordion-border-radius": "7px",
+    "accordion-shadow": true,
+    "accordion-gap": "10px",
+    "accordion-padding": "20px",
+    "expand-icon": "plus",
+    "collapse-icon": "minus",
+    "active-icon-color": "accent",
+    "allow-multiple-open": false
+  },
+  "cta": {
+    "background": "light-background",
+    "content-alignment": "center",
+    "icon-position": "above-heading",
+    "button-style": "primary"
+  },
+  "gallery": {
+    "background": "light-background",
+    "desktop-columns": 4,
+    "tablet-columns": 2,
+    "mobile-columns": 2,
+    "image-count": 8,
+    "image-aspect-ratio": "3:4",
+    "gap": "10px",
+    "lightbox": true
+  },
+  "footer": {
+    "background": "primary",
+    "text-color": "#FFFFFF",
+    "link-color": "#FFFFFF",
+    "link-hover-color": "accent",
+    "logo-version": "white",
+    "desktop-columns": 5,
+    "column-content": [
+      "logo-and-company-information",
+      "quick-links",
+      "services",
+      "contact-information",
+      "certifications"
+    ]
+  },
+  "homepage-section-order": [
+    "top-bar",
+    "header",
+    "hero",
+    "trust-bar",
+    "about",
+    "services",
+    "inspection-areas",
+    "demolition",
+    "why-choose-us",
+    "service-areas",
+    "reviews",
+    "faq",
+    "cta",
+    "gallery",
+    "footer"
+  ],
+  "mockup": {
+    "headings": "Lorem ipsum",
+    "eyebrows": "Lorem ipsum",
+    "paragraphs": "Lorem ipsum",
+    "card-content": "Lorem ipsum",
+    "faq-content": "Lorem ipsum",
+    "reviews": "Placeholder content",
+    "navigation": "Functional labels",
+    "buttons": "Functional labels",
+    "forms": "Functional labels",
+    "logos": "Actual assets",
+    "photography": "Actual assets",
+    "contact-information": "Actual information",
+    "search-engine-indexing": false,
+    "form-submission": false
+  }
+}

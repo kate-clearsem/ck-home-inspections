@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs>
+    <style>
+      .e {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <g id="b" data-name="Group 41">
+    <circle id="c" data-name="Ellipse 4" class="e" cx="11" cy="11" r="10"/>
+    <path id="d" data-name="Path 157" class="e" d="M11,5v6l4,2"/>
+  </g>
+</svg>

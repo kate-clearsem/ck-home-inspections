@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 55">
+  <defs>
+    <style>
+      .g {
+        fill: none;
+        stroke: #2452aa;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 5px;
+      }
+    </style>
+  </defs>
+  <g id="b" data-name="Group 19">
+    <g id="c" data-name="Group 18">
+      <rect id="d" data-name="Rectangle 39" class="g" x="12.5" y="2.5" width="20" height="10" rx="1" ry="1"/>
+      <path id="e" data-name="Path 96" class="g" d="M32.5,7.5h5c2.76,0,5,2.24,5,5v35c0,2.76-2.24,5-5,5H7.5c-2.76,0-5-2.24-5-5V12.5c0-2.76,2.24-5,5-5h5"/>
+      <path id="f" data-name="Path 97" class="g" d="M15,32.5l5,5,10-10"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 55.01 52.51">
+  <defs>
+    <style>
+      .o {
+        fill: none;
+        stroke: #2452aa;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 5px;
+      }
+    </style>
+  </defs>
+  <g id="b" data-name="Group 7">
+    <g id="c" data-name="Group 6">
+      <path id="d" data-name="Path 74" class="o" d="M27.5,47.5v-22.5"/>
+      <path id="e" data-name="Path 75" class="o" d="M32.5,15c5.52,0,10,4.48,10,10v7.5c0,8.28-6.72,15-15,15s-15-6.72-15-15v-7.5c0-5.52,4.48-10,10-10h10Z"/>
+      <path id="f" data-name="Path 76" class="o" d="M32.8,7.2l4.7-4.7"/>
+      <path id="g" data-name="Path 77" class="o" d="M50.01,50.01c0-5.34-4.19-9.75-9.53-10"/>
+      <path id="h" data-name="Path 78" class="o" d="M50.01,10c0,5.08-3.82,9.35-8.88,9.93"/>
+      <path id="i" data-name="Path 79" class="o" d="M52.51,30h-10"/>
+      <path id="j" data-name="Path 80" class="o" d="M5,50.01c0-5.34,4.19-9.75,9.53-10"/>
+      <path id="k" data-name="Path 81" class="o" d="M5,10c0,5.08,3.82,9.35,8.88,9.93"/>
+      <path id="l" data-name="Path 82" class="o" d="M12.5,30H2.5"/>
+      <path id="m" data-name="Path 83" class="o" d="M17.5,2.5l4.7,4.7"/>
+      <path id="n" data-name="Path 84" class="o" d="M20,15.33v-2.83c0-4.14,3.36-7.5,7.5-7.5s7.5,3.36,7.5,7.5v2.82"/>
+    </g>
+  </g>
+</svg>

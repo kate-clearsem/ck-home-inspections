@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 55 43">
+  <defs>
+    <style>
+      .h {
+        fill: none;
+        stroke: #2452aa;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 5px;
+      }
+    </style>
+  </defs>
+  <g id="b" data-name="Group 14">
+    <g id="c" data-name="Group 13">
+      <path id="d" data-name="Path 88" class="h" d="M22.4,17.43V4.99c0-1.37,1.11-2.49,2.49-2.49h4.97c1.37,0,2.49,1.11,2.49,2.49h0v12.44"/>
+      <path id="e" data-name="Path 89" class="h" d="M32.35,7.48c8.24,0,14.93,6.68,14.93,14.93h0v7.46"/>
+      <path id="f" data-name="Path 90" class="h" d="M7.48,29.86v-7.46c0-8.24,6.68-14.93,14.93-14.93h0"/>
+      <rect id="g" data-name="Rectangle 31" class="h" x="2.5" y="30.5" width="50" height="10" rx="1" ry="1"/>
+    </g>
+  </g>
+</svg>

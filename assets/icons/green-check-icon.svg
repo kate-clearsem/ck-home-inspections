@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23 23">
+  <defs>
+    <style>
+      .e {
+        fill: none;
+        stroke: #578b2c;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="b" data-name="Group 1068">
+    <path id="c" data-name="Path 635" class="e" d="M21.3,9.5c1.1,5.41-2.39,10.69-7.8,11.79-5.41,1.1-10.69-2.39-11.79-7.8S4.09,2.8,9.51,1.7c2.39-.49,4.88-.08,6.99,1.14"/>
+    <path id="d" data-name="Path 636" class="e" d="M8.5,10.5l3,3L21.5,3.5"/>
+  </g>
+</svg>
