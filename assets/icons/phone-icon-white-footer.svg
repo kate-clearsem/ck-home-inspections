@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs>
+    <style>
+      .c {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <path id="b" data-name="Path 637" class="c" d="M12.83,15.57c.42.2.93.07,1.21-.3l.35-.47c.38-.5.97-.8,1.6-.8h3c1.1,0,2,.9,2,2v3c0,1.1-.9,2-2,2C9.06,21,1,12.94,1,3c0-1.1.9-2,2-2h3c1.1,0,2,.9,2,2v3c0,.63-.3,1.22-.8,1.6l-.47.35c-.38.29-.5.8-.29,1.23,1.37,2.78,3.61,5.02,6.39,6.38"/>
+</svg>
