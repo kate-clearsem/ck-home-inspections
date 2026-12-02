@@ -237,14 +237,7 @@ if (mapCard && mapObject && mapTooltip && mapTooltipTitle && mapTooltipLink) {
       if (!event.target.closest(".map-location, .b")) closeMapTooltip();
     });
 
-    const initialMarker = locationMarkers.get("st-augustine");
-    if (initialMarker) {
-      activeLocationId = "st-augustine";
-      initialMarker.classList.add("is-active");
-      markerCountyIds(initialMarker).forEach((countyId) => {
-        mapDocument.getElementById(countyId)?.classList.add("is-active");
-      });
-    }
+    activateMapLocation("st-augustine");
   };
 
   mapObject.addEventListener("load", () => {

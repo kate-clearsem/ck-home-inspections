@@ -225,7 +225,7 @@
         "Seminole County"
       ],
       "initial-active-location": "st-augustine",
-      "initial-tooltip": "hidden",
+      "initial-tooltip": "visible",
       "split-county-groups": {
         "jacksonville": ["county-06", "county-08"],
         "palatka": ["county-23", "county-17"],
