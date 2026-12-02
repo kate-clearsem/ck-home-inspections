@@ -179,8 +179,9 @@
   },
   "why-choose-us": {
     "background-type": "full-width-image",
+    "background-image": "assets/images/CK_WhyChooseUs_BG.jpg",
     "overlay-color": "primary",
-    "overlay-opacity": 0.9,
+    "overlay-opacity": 0.8,
     "text-color": "#FFFFFF",
     "heading-style": "center-aligned",
     "desktop-columns": 4,
@@ -195,7 +196,66 @@
     "content-position": "left",
     "map-position": "right",
     "heading-style": "left-aligned",
-    "location-list-columns": 2
+    "location-list-columns": 2,
+    "map": {
+      "asset": "assets/maps/CK_Map.svg",
+      "county-default-fill": "#C9C9C9",
+      "county-highlight-fill": "#ACC2E5",
+      "county-boundary-color": "#FFFFFF",
+      "county-boundary-width": "1pt",
+      "marker-color": "#0D2E5A",
+      "marker-outline-color": "#FFFFFF",
+      "marker-outline": "thick",
+      "marker-radius": "9.5",
+      "marker-outline-width": "3.2",
+      "marker-shadow": true,
+      "marker-animation": "prominent-pulsing-glow-on-all-markers",
+      "container-background": "transparent",
+      "container-border": "none",
+      "container-shadow": false,
+      "map-max-width": "560px",
+      "marker-labels": "visible-on-hover-or-active",
+      "missing-county-markers": [
+        "Nassau County",
+        "Baker County",
+        "Clay County",
+        "Putnam County",
+        "Gilchrist County",
+        "Bradford County",
+        "Seminole County"
+      ],
+      "initial-active-location": "st-augustine",
+      "initial-tooltip": "hidden",
+      "split-county-groups": {
+        "jacksonville": ["county-06", "county-08"],
+        "palatka": ["county-23", "county-17"],
+        "putnam-county": ["county-23", "county-17"]
+      },
+      "county-location-overrides": {
+        "county-03": "baker-county",
+        "county-16": "clay-county",
+        "county-17": "putnam-county"
+      },
+      "tooltip-background": "#FFFFFF",
+      "tooltip-border-radius": "7px",
+      "tooltip-shadow": "subtle",
+      "tooltip-location-name-color": "#0D2E5A",
+      "tooltip-location-name-font-family": "Martel Sans",
+      "tooltip-location-name-font-weight": 600,
+      "tooltip-secondary-text": "Explore Service Area",
+      "tooltip-secondary-color": "#2452AA",
+      "tooltip-arrow-color": "#578B2C",
+      "tooltip-placement": "Reference-aligned with clipping and marker collision avoidance",
+      "interaction-support": [
+        "desktop-hover",
+        "mobile-tap",
+        "keyboard-focus"
+      ],
+      "active-location-limit": 1,
+      "outside-click-closes-tooltip": true,
+      "reduced-motion": true,
+      "future-location-links": "Use #service-areas until SEO location pages exist"
+    }
   },
   "reviews": {
     "background": "light-background",

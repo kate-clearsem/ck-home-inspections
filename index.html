@@ -229,15 +229,19 @@
               <li>Jacksonville</li><li>Gainesville</li><li>Fleming Island</li><li>St. Augustine</li>
               <li>Middleburg</li><li>Palatka</li><li>Green Cove Springs</li><li>Orange Park</li>
             </ul>
-            <a class="button button--primary" href="#contact">See All Service Areas</a>
+            <a class="button button--primary" href="#request-service">Request Inspection</a>
           </div>
-          <div class="map-card reveal">
-            <svg class="florida-map" viewBox="0 0 500 450" role="img" aria-labelledby="florida-map-title florida-map-description">
-              <title id="florida-map-title">Northeast Florida service areas</title>
-              <desc id="florida-map-description">Florida outline with the Northeast Florida service region highlighted in green. Served communities are listed alongside the map.</desc>
-              <path class="florida-map__state" d="M154.6,38.4 L182.9,38.0 L190.7,56.9 L342.9,66.1 L345.7,80.0 L352.6,79.7 L355.1,66.5 L352.9,54.4 L358.3,49.4 L371.5,54.7 L387.2,57.2 L390.7,85.3 L397.9,117.0 L414.5,158.7 L440.0,203.2 L436.2,206.4 L437.5,227.0 L448.2,250.2 L468.3,311.4 L461.7,380.1 L456.3,381.2 L450.7,397.9 L452.6,403.3 L441.6,415.4 L437.2,412.5 L426.5,417.5 L408.3,420.3 L402.9,413.6 L405.4,403.6 L392.5,374.8 L382.5,369.4 L373.7,373.4 L366.8,357.3 L364.9,344.2 L352.9,329.6 L350.1,320.0 L352.0,306.1 L345.4,303.6 L347.0,311.8 L341.0,313.9 L322.8,278.7 L315.5,269.8 L332.8,243.8 L321.5,245.2 L314.0,253.4 L306.4,240.6 L316.5,205.0 L318.4,175.4 L311.4,168.3 L309.2,158.7 L298.2,156.5 L285.4,140.9 L275.0,134.5 L274.3,124.9 L267.1,121.3 L261.1,110.6 L239.1,96.4 L220.0,99.6 L220.9,109.6 L214.6,107.8 L190.7,119.9 L165.3,122.7 L165.9,115.6 L159.9,107.1 L130.1,87.8 L108.7,79.7 L89.5,77.5 L38.6,85.0 L47.1,75.4 L42.7,70.0 L44.9,59.4 L32.0,46.9 L33.9,38.4 Z"/>
-              <path class="florida-map__coverage" d="M275 65 L341 68 L345 80 L352 79 L355 69 L370 59 L385 62 L388 86 L394 116 L406 150 L393 149 L382 141 L370 145 L355 139 L340 146 L325 138 L311 144 L298 134 L290 121 L283 107 L277 92 Z"/>
-            </svg>
+          <div class="map-card reveal" id="service-area-map">
+            <object class="service-map" data="assets/maps/CK_Map.svg" type="image/svg+xml" aria-label="Interactive map of Northeast Florida service areas">
+              <p>Interactive map unavailable. View the service area locations listed alongside it.</p>
+            </object>
+            <div class="map-tooltip" id="service-area-tooltip" role="status" aria-live="polite" aria-atomic="true" hidden>
+              <span class="map-tooltip__title"></span>
+              <a class="map-tooltip__link" href="#service-areas" data-location-slug="">
+                Explore Service Area
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
           </div>
         </div>
       </section>
